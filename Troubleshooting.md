@@ -20,7 +20,7 @@ After reconnect, wait for a valid fresh source update. Do not modify a disabled 
 
 ## Home or appliance cards differ from expectations
 
-Review your private `HA_SWITCH_ENTITIES` list and enabled/order values. There is no personal Home list built into the service. Check direct HA configuration and current entity availability. Disabled/unknown entities are not an off state.
+Review your private `HA_SWITCH_ENTITIES` dictionary and the enabled/order values of its entries. An empty dictionary (`{}`) intentionally renders no Home buttons. There is no personal Home mapping built into the service. Check direct HA configuration and current entity availability. Disabled/unknown entities are not an off state.
 
 Review appliance mappings and visibility preferences. A timer alone does not establish active operation, and a shared circuit reading cannot be attributed to one appliance. Do not assign native Water/EV/controller fields to HA mirrors to make a missing card appear.
 
@@ -36,4 +36,4 @@ Compare source occurrence time with the current time and timezone. An old unackn
 
 Compare served assets/build identity with the approved backend's `source-info.json`. Old tabs, reverse-proxy caching and workers are distinct layers. Do not delete server notification state as a cache-clearing step. A newly translated README is not proof that translated UI assets have been released and adopted.
 
-Report remaining bugs with minimal redacted reproduction, exact versions, expected behavior and actual evidence. Private vulnerabilities follow [SECURITY.md](https://github.com/victron-venus/inverter-dashboard/blob/6b9b0bd1b589ebb3fbfe8f50679f2d9f1bffd645/SECURITY.md), not a public diagnostic dump.
+Report remaining bugs with minimal redacted reproduction, exact versions, expected behavior and actual evidence. Private vulnerabilities follow [SECURITY.md](https://github.com/victron-venus/inverter-dashboard/blob/fdd46db07c0a85ad5fc4c92d2d864ed0c3c10e72/SECURITY.md), not a public diagnostic dump.

@@ -8,7 +8,7 @@ The dashboard preserves a native alarm's occurrence time. Returning to the home 
 
 Inactive but unacknowledged Victron notifications can still appear as warnings. Acknowledged history is not replayed as a new active alarm. Local dismissal affects the dashboard view; device acknowledgement/silence is a separate, guarded command. Clicking a system notification only opens the dashboard and does not operate equipment.
 
-![Source event time, reconnect protection and separate delivery stages](https://raw.githubusercontent.com/victron-venus/inverter-dashboard/6b9b0bd1b589ebb3fbfe8f50679f2d9f1bffd645/docs/assets/notification-lifecycle.svg)
+![Source event time, reconnect protection and separate delivery stages](https://raw.githubusercontent.com/victron-venus/inverter-dashboard/fdd46db07c0a85ad5fc4c92d2d864ed0c3c10e72/docs/assets/notification-lifecycle.svg)
 
 ## Enable Web Push deliberately
 
@@ -26,4 +26,4 @@ Messages expire 300 seconds after their source time and use bounded retries. Sou
 
 A test API response of `202`/`queued` proves the server queued work. A provider success proves provider acceptance. Neither proves that the browser processed the push or that the OS displayed a banner. Diagnose queue, provider, service worker and OS permissions separately. Never post endpoint capability URLs or private store contents in an issue.
 
-The [detailed lifecycle guide](https://github.com/victron-venus/inverter-dashboard/blob/6b9b0bd1b589ebb3fbfe8f50679f2d9f1bffd645/docs/notifications.md) includes an accessible SVG, APIs, provider restrictions and expiry limits. [Frontend provenance](https://github.com/victron-venus/inverter-dashboard/blob/6b9b0bd1b589ebb3fbfe8f50679f2d9f1bffd645/docs/frontend-assets.md) explains how to identify the exact service-worker build.
+The [detailed lifecycle guide](https://github.com/victron-venus/inverter-dashboard/blob/fdd46db07c0a85ad5fc4c92d2d864ed0c3c10e72/docs/notifications.md) includes an accessible SVG, APIs, provider restrictions and expiry limits. [Frontend provenance](https://github.com/victron-venus/inverter-dashboard/blob/fdd46db07c0a85ad5fc4c92d2d864ed0c3c10e72/docs/frontend-assets.md) explains how to identify the exact service-worker build.
