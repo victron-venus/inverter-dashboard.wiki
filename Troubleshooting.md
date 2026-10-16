@@ -36,4 +36,4 @@ Compare source occurrence time with the current time and timezone. An old unackn
 
 Compare served assets/build identity with the approved backend's `source-info.json`. Old tabs, reverse-proxy caching and workers are distinct layers. Do not delete server notification state as a cache-clearing step. A newly translated README is not proof that translated UI assets have been released and adopted.
 
-Report remaining bugs with minimal redacted reproduction, exact versions, expected behavior and actual evidence. Private vulnerabilities follow [SECURITY.md](https://github.com/victron-venus/inverter-dashboard/blob/fdd46db07c0a85ad5fc4c92d2d864ed0c3c10e72/SECURITY.md), not a public diagnostic dump.
+Report remaining bugs with minimal redacted reproduction, exact versions, expected behavior and actual evidence. Private vulnerabilities follow [SECURITY.md](https://github.com/victron-venus/inverter-dashboard/blob/c11aca7b62e60df4b4a138562586e54fb45066ec/SECURITY.md), not a public diagnostic dump.
